@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ma Maison du Beignet – Beignets frais en ligne</title>
+<meta name="description" content="Commandez des beignets faits main, glacés chaque matin. Livraison ou retrait en boutique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#accueil">Ma Maison du Beignet</a>
+  <nav>
+    <a href="#menu">Nos beignets</a>
+    <a href="#infos">Infos</a>
+  </nav>
+  <button class="cart-btn" id="openCart" aria-label="Ouvrir le panier">Panier <span id="cartCount">0</span></button>
+</header>
+
+<main>
+  <section class="hero" id="accueil">
+    <div class="hero-text">
+      <h1>Glacés à la main, chaque matin.</h1>
+      <p>Commandez vos beignets en ligne et récupérez-les tièdes en boutique, ou faites-vous livrer.</p>
+      <a class="btn" href="#menu">Voir les beignets</a>
+    </div>
+    <div class="hero-donut" id="heroDonut" aria-hidden="true"></div>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Nos beignets</h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="infos" class="infos">
+    <div><h3>Horaires</h3><p>Du mardi au dimanche, 7h – 18h</p></div>
+    <div><h3>Retrait</h3><p>12 rue des Délices, à retirer en 20 minutes</p></div>
+    <div><h3>Livraison</h3><p>Gratuite dès 100f, sinon 250f €</p></div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Ma Maison du Beignet</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Panier" aria-hidden="true">
+  <div class="drawer-head"><h2>Votre panier</h2><button id="closeCart" aria-label="Fermer">✕</button></div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><strong id="cartTotal">0,00 €</strong></div>
+    <form id="orderForm">
+      <input name="nom" placeholder="Votre nom" required>
+      <input name="tel" type="tel" placeholder="Téléphone" required>
+      <select name="mode"><option>Retrait en boutique</option><option>Livraison</option></select>
+      <input name="adresse" placeholder="Adresse (si livraison)">
+      <button class="btn" type="submit">Envoyer la commande</button>
+    </form>
+  </div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
